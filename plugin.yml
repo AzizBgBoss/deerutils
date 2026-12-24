@@ -1,0 +1,16 @@
+name: DeerUtils
+version: 1.0
+main: DeerUtils
+commands:
+  setuplogin:
+    description: Create or visit the login world
+    usage: /setuplogin
+  setuppad:
+    description: Register the PIN pad signs
+    usage: /setuppad
+  resetpin:
+    description: Reset a player's PIN
+    usage: /resetpin <player>
+  report:
+    description: Report something to the staff
+    usage: /report <message>
